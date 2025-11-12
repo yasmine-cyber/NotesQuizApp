@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.LoginController" alignment="CENTER" spacing="10">
+    <Label text="Connexion"/>
+    <TextField fx:id="usernameField" promptText="Nom d'utilisateur"/>
+    <PasswordField fx:id="passwordField" promptText="Mot de passe"/>
+    <Button text="Se connecter" onAction="#login"/>
+    <Label fx:id="errorLabel" text="" style="-fx-text-fill: red;"/>
+</VBox>

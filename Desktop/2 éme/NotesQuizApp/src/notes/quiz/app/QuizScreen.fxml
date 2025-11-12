@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.QuizScreenController" alignment="CENTER" spacing="10">
+    <Label fx:id="titleLabel" text="Quiz"/>
+    <Label fx:id="questionLabel" text="Question"/>
+    <RadioButton fx:id="option1" text="Option 1"/>
+    <RadioButton fx:id="option2" text="Option 2"/>
+    <RadioButton fx:id="option3" text="Option 3"/>
+    <RadioButton fx:id="option4" text="Option 4"/>
+    <Label fx:id="scoreLabel" text="Score : 0"/>
+    <Button fx:id="nextButton" text="Suivant" onAction="#nextQuestion"/>
+    <Button text="Retour" onAction="#goBack"/>
+</VBox>

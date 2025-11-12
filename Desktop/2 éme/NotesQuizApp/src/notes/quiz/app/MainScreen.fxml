@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.MainScreenController" alignment="CENTER" spacing="10">
+    <Label fx:id="welcomeLabel" text="Bienvenue, étudiant !"/>
+    <Button text="Gérer mes notes" onAction="#goToNotes"/>
+    <Button text="Passer un quiz" onAction="#goToQuiz"/>
+    <Button text="Déconnexion" onAction="#logout"/>
+</VBox>

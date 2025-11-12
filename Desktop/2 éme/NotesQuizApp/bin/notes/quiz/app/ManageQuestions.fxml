@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.collections.*?>
+<?import java.lang.String?> <!-- Ajout de cet import pour String -->
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.ManageQuestionsController" alignment="CENTER" spacing="10">
+    <Label text="Gérer les questions du quiz" fx:id="titleLabel"/>
+    <TextField fx:id="questionField" promptText="Question"/>
+    <TextField fx:id="option1Field" promptText="Option 1"/>
+    <TextField fx:id="option2Field" promptText="Option 2"/>
+    <TextField fx:id="option3Field" promptText="Option 3"/>
+    <TextField fx:id="option4Field" promptText="Option 4"/>
+    <ComboBox fx:id="correctOptionCombo" promptText="Bonne réponse">
+        <items>
+            <FXCollections fx:factory="observableArrayList">
+                <String fx:value="Option 1"/>
+                <String fx:value="Option 2"/>
+                <String fx:value="Option 3"/>
+                <String fx:value="Option 4"/>
+            </FXCollections>
+        </items>
+    </ComboBox>
+    <Button text="Ajouter question" onAction="#addQuestion"/>
+    <TableView fx:id="questionsTable" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="questionColumn" text="Question" prefWidth="150"/>
+            <TableColumn fx:id="actionColumn" text="Actions" prefWidth="120"/>
+        </columns>
+    </TableView>
+    <Button text="Retour" onAction="#goBack"/>
+</VBox>

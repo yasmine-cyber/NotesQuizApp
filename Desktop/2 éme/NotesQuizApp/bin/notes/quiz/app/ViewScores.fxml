@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.ViewScoresController" alignment="CENTER" spacing="10">
+    <Label text="Voir les scores des utilisateurs" fx:id="titleLabel"/>
+    <TableView fx:id="scoresTable" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="usernameColumn" text="Nom d'utilisateur" prefWidth="120"/>
+            <TableColumn fx:id="scoreColumn" text="Score" prefWidth="80"/>
+        </columns>
+    </TableView>
+    <Button text="Retour" onAction="#goBack"/>
+</VBox>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.NotesScreenController" alignment="CENTER" spacing="10">
+    <Label text="Gérer mes notes" fx:id="titleLabel"/>
+    <ComboBox fx:id="categoryCombo" promptText="Sélectionner une catégorie"/>
+    <TextField fx:id="titleField" promptText="Titre de la note"/>
+    <TextArea fx:id="contentField" promptText="Contenu de la note"/>
+    <Button text="Ajouter note" onAction="#addNote"/>
+    <Button text="Retour" onAction="#goBack"/>
+    <TableView fx:id="notesTable" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="titleColumn" text="Titre" prefWidth="100"/>
+            <TableColumn fx:id="categoryColumn" text="Catégorie" prefWidth="80"/>
+            <TableColumn fx:id="contentColumn" text="Contenu" prefWidth="150"/>
+            <TableColumn fx:id="createdAtColumn" text="Date" prefWidth="120"/>
+        </columns>
+    </TableView>
+</VBox>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

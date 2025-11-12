@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.collections.*?>
+<?import java.lang.String?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="notes.quiz.app.ManageUsersController" alignment="CENTER" spacing="10">
+    <Label text="Gérer les utilisateurs" fx:id="titleLabel"/>
+    <TextField fx:id="usernameField" promptText="Nom d'utilisateur"/>
+    <PasswordField fx:id="passwordField" promptText="Mot de passe"/>
+    <ComboBox fx:id="roleCombo" promptText="Rôle">
+        <items>
+            <FXCollections fx:factory="observableArrayList">
+                <String fx:value="admin"/>
+                <String fx:value="etudiant"/>
+            </FXCollections>
+        </items>
+    </ComboBox>
+    <Button text="Ajouter utilisateur" onAction="#addUser"/>
+    <TableView fx:id="usersTable" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="usernameColumn" text="Nom d'utilisateur" prefWidth="100"/>
+            <TableColumn fx:id="roleColumn" text="Rôle" prefWidth="80"/>
+            <TableColumn fx:id="actionColumn" text="Actions" prefWidth="120"/>
+        </columns>
+    </TableView>
+    <Button text="Retour" onAction="#goBack"/>
+</VBox>
